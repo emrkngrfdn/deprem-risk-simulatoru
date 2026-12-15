@@ -1,0 +1,14 @@
+TEST SENARYOLARI (yalnizca degerlendiriciler icindir; ogrencilerle paylasmayin)
+
+Her klasorde iki alt klasor vardir:
+  senaryo/        : Senaryo Uretici sayfasinda ayni numarayla indirilen dosyalarin aynisi
+  beklenen_cikti/ : simulasyon_ozeti.txt, depremler.txt, risk_*.txt ve deprem_<no>/ detay dosyalari
+
+
+Senaryo        Kontrol kodu  Sorgu depremi  Guclendirilecek yollar
+senaryo_0001   DC7D-6915     116 (M=6.7)   Y00680,Y01152,Y01272,Y00069,Y00014
+senaryo_0137   6615-E0F4     101 (M=6.3)   Y00841,Y01214,Y00033
+senaryo_0428   721F-F407     83 (M=6.7)    Y01161,Y01344,Y00025,Y01315
+senaryo_0715   F487-7FD9     143 (M=6.5)   Y00655,Y00864,Y00804
+senaryo_0999   60EF-0CF6     110 (M=6.7)   Y01293,Y01333,Y00488,Y00541
+
